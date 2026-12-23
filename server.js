@@ -25,7 +25,7 @@ const PORT = process.env.PORT || 3000;
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://sed098747-blip.github.io"
+    "https://sedo98747-blip.github.io"
   ]
 }));
 
