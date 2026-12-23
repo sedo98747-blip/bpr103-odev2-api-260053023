@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "masaNo": 1,
+    "kalemler": [
+      {
+        "urunId": 19,
+        "ad": "Şam Şavurma",
+        "fiyat": 250,
+        "adet": 1,
+        "araToplam": 250
+      }
+    ],
+    "toplam": 250,
+    "durum": "hazirlaniyor",
+    "tarih": "2026-12-23T18:23:47.839Z"
+  }
+]
